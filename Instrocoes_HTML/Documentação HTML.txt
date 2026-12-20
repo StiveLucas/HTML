@@ -25,14 +25,26 @@ Já o Body é o conteudo da página, onde poderemos desenvolver ela do jeito que
 		
 1. Funções Básicas do Body
 
-	h1, h2, h3, h4, h5, h6   São Funções de Titulo, h1 é o Maior e h6 é o Menor.
+	1.1 Funções Básicas Principais do Body.
 
-		Fórmula: <h1>Digite o que quiser</h1>
-
-	p  -> É uma Função de Parágrafo, Ele é bem menor que um Título.
-
-		Fórmula: <p>Digite o que quiser</p>
-		
-
+		h1, h2, h3, h4, h5, h6   São Funções de Escrever Textos de Diferentes Tamanhos, h1 é o Maior e h6 é o Menor.
 	
+			Fórmula: <h1>Digite o que quiser</h1>
+	
+		p  -> É uma Função de Parágrafo, Ele é bem menor que um Título.
+	
+			Fórmula: <p>Digite o que quiser</p>
+		
+		small  -> Essa Função deixa o Texto bem Pequeno.
+	
+			Fórmula: <small>Digite o que quiser</small>
 
+	1.2 Funções Básicas de Decoração ou Organização. 
+
+		hr  -> É Apenas uma Linha Para separar de algo.(Puramente para Decoração e Organização).
+	
+			Fórmula: <hr>
+
+		i  -> Deixa o Texto em Itálico
+
+			Fórmula: <i>Digite o que quiser</i>
