@@ -17,7 +17,11 @@ Para criar a área de trabalho do Html e começar seu Site apenas digite "!" e d
 Esse Head Representa o arquivo da página, Nela você pode definir titulo, imagem do ícone da página etc..
 Já o Body é o conteudo da página, onde poderemos desenvolver ela do jeito que Precisarmos.
 
-1. Funções Básicas do Head]
+Para fazer um Comentário basta fazer <!---->. Digite no meio dele, assim:
+
+	<!--Digite o que quiser-->
+
+1. Funções Básicas do Head
 
 	title  -> Essa Função define o Título da Página Web.
 
@@ -45,6 +49,20 @@ Já o Body é o conteudo da página, onde poderemos desenvolver ela do jeito que
 	
 			Fórmula: <hr>
 
+		br  -> Serve para fazer uma Quebra de linha, durante a escrita de um texto.
+
+			Fórmula: <br>
+
+			Exemplo de uso:  <p>Goku: <br> Kameeehaa!</p>
+
+		strong  -> Coloca o texto em Negrito.
+
+			Fórmula: <strong>Digite o que quiser</strong>
+		
 		i  -> Deixa o Texto em Itálico
 
 			Fórmula: <i>Digite o que quiser</i>
+
+		u  -> Deixa o Texto Sublinhado
+
+			Fórmula: <u>Digite o que quiser</u>
