@@ -17,6 +17,22 @@ Para criar a área de trabalho do Html e começar seu Site apenas digite "!" e d
 Esse Head Representa o arquivo da página, Nela você pode definir titulo, imagem do ícone da página etc..
 Já o Body é o conteudo da página, onde poderemos desenvolver ela do jeito que Precisarmos.
 
-1. Funções Básicas
+1. Funções Básicas do Head]
+
+	title  -> Essa Função define o Título da Página Web.
+
+		Fórmula:  <title>Digite o que quiser</title>
+		
+1. Funções Básicas do Body
 
 	h1, h2, h3, h4, h5, h6   São Funções de Titulo, h1 é o Maior e h6 é o Menor.
+
+		Fórmula: <h1>Digite o que quiser</h1>
+
+	p  -> É uma Função de Parágrafo, Ele é bem menor que um Título.
+
+		Fórmula: <p>Digite o que quiser</p>
+		
+
+	
+
