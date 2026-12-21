@@ -27,6 +27,7 @@ Para fazer um Comentário basta fazer <!---->. Digite no meio dele, assim:
 
 		Fórmula:  <title>Digite o que quiser</title>
 		
+		
 1. Funções Básicas do Body
 
 	1.1 Funções Básicas Principais do Body.
@@ -42,6 +43,19 @@ Para fazer um Comentário basta fazer <!---->. Digite no meio dele, assim:
 		small  -> Essa Função deixa o Texto bem Pequeno.
 	
 			Fórmula: <small>Digite o que quiser</small>
+
+		img  -> Permite Colocar uma foto na página web. MAS ATENÇÃO: A imagem deve estar na mesma Pasta do arquivo.
+
+			Fórmula: <img src="<Coloque a imagem do mesmo jeito que está no Arquivo>" alt="<Coloque um Texto, caso dê erro será exibido esse texto>">
+
+			Exemplo de uso: <img src="Imagem de Marte.webp" alt="Foto de Marte">
+
+		a  -> Cria um link, onde pode levar para qualquer outro Site ou página Web.
+
+			Fórmula: <a href="<Coloque o Link que Desejar>">Digite o que quiser</a>
+
+			Exemplo de uso:  <a href="https://www.youtube.com/">YouTube</a>
+
 
 	1.2 Funções Básicas de Decoração ou Organização. 
 
@@ -66,3 +80,35 @@ Para fazer um Comentário basta fazer <!---->. Digite no meio dele, assim:
 		u  -> Deixa o Texto Sublinhado
 
 			Fórmula: <u>Digite o que quiser</u>
+
+	1.2A Funções para criar Lista.
+
+		Existe dois tipos de Listas no HTML
+
+		Desordenada
+
+			1° Use a Função ul.
+			2° Dentro da Função ul use a Função li, cada li é um item da lista.
+
+			Fórmula: 
+
+				<ul>
+		            <li>Item1</li>
+					<li>Item2</li>
+					<li>Item3</li>
+					etc ...
+		        </ul>
+
+		Ordenada
+
+			1° Use a Função ol.
+			2° Dentro da Função ol use a Função li, cada li é um item da lista.
+
+			Fórmula: 
+
+				<ol>
+		            <li>Item1</li>
+					<li>Item2</li>
+					<li>Item3</li>
+					etc ...
+		        </ol>
