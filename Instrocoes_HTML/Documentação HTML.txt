@@ -56,6 +56,14 @@ Para fazer um Comentário basta fazer <!---->. Digite no meio dele, assim:
 
 			Exemplo de uso:  <a href="https://www.youtube.com/">YouTube</a>
 
+			Atributos que pode usar no a:
+
+				target  -> Serve para abrir a página na mesma guia ou em uma nova guia:
+
+					_Self  -> Abre na mesma Guia
+					
+					_Blank  -> Abre em uma Guia nova
+					
 
 	1.2 Funções Básicas de Decoração ou Organização. 
 
