@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!--Essa é a Segunda forma de Adcionar o CSS no HTML-->
+        <!--Definindo o Nome da Classe, que Chama-Se Segunda_Forma e Definindo os Valores Dela.-->
+        <style>    
+            .Segunda_Forma{
+                color: blue;
+                font-size: 22px;
+            }
+        </style>
+
+        <!--Essa é a Terceira Forma de Adcionar o CSS no HTML-->
+        <!--Aqui chamamos o CSS que está em outro Arquivo. <link rel="stylesheet" href="<Coloque o nome do Arquivo>"> -->
+        <link rel="stylesheet" href="Estilos.css">
+
+        <title>Formas de Aplicar Css</title>
+    </head>
+    
+    <body>
+        <h1>Exibindo 3 Formas de Usar o CSS no HTML</h1>
+
+        <!--Para Definir no Elemento, Apenas coloque o atributo style e Modificar oque Pretende-->
+        <p style="color: orange; font-size: 30px;">1°  -> Pode Definir Diretamente no Elemento</p>
+        
+        <!--Aqui Colocamos o Atributo class e Passamos a Classe Segunda_Forma para o Elemento Herda Tudo Dela-->
+        <p class="Segunda_Forma"> 2° -> Pode Definir no Head o style, Porém é necessário 
+            Definir uma Classe. <br>Dentro da Classe, Defina os Valores que Deseja Alterar.
+        </p>
+
+        <!--Aqui pegamos o CSS de um Arquivo dentro da mesma pasta, Essa forma é mais recomendada-->
+        <p class="Terceira_Forma">3° -> Criamos um arquivo onde o Css vai ser Configurados. Chamamos esse arquivo no HTML e colocamos as Classes nos Elementos</p>
+    </body>
+</html>
