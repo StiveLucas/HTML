@@ -1,0 +1,22 @@
+
+/* Aqui mostro as formas de usar as cores nas Propriedades*/
+
+/*Nesse apenas colocamos o nome da cor em inglês e o VsCode nos ajuda a completar */
+.PalavraChave{
+    background-color: orange;
+}
+
+/*Nesse Usamos o RGB que com a mistura do Vermelho, Verde e Azul. Fazemos todas as cores.
+  Mude os valores de 0 até 255 e veja o resultado. 
+*/
+.RGB{
+    background-color: rgb(100, 100, 100);
+}
+
+/*Nesse Usamos o RGBA que com a mistura do Vermelho, Verde e Azul. Fazemos todas as cores, além disso 
+  mechemos na opacidade da cor, podendo deixar mais transparente. 
+  Mude os valores de 0 até 255 e a opacidade vai de 0 a 1. Veja o resultado. 
+*/
+.RGBA{
+    background-color: rgba(125, 100, 86, 0.5);
+}
