@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Box Model</title>
+
+        <style>
+
+            /*Aqui vou mostrar o uso do Margin e Padding.*/
+
+            /* Configurando a Página inteira*/
+            *{
+                background-color: black;
+                color: white;
+                font-family: Arial, Helvetica, sans-serif;
+
+                /* Tirando qualquer Espaçamento da Página inteira.*/
+                margin: 0px;
+                padding: 0px;
+            }
+
+            /*Mostrando utilidades do Margin*/
+            .Margin_Padrao{
+                /*Desta maneira usamos o margin padrão que coloca um espaçamento para todos os lados.*/
+                margin: 50px;
+            }
+
+            .Margin_VericalLateral{
+                /*Desta maneira o margin faz o Espaçamento Vertical e Lateral*/
+                /*margin: <Vertical> <Lateral>;*/
+                margin: 90px 60px;
+            }
+
+            .Margin_Direcoes_Individuais{
+                /*Desta maneira o margin faz o Espaçamento de Forma única em todas as Direções*/
+                /*margin: <Cima> <Direita> <Baixo> <Esquerda>;*/
+                margin: 80px 20px 20px 80px;
+            }
+
+            /*OBS: Pode Fazer a Mesma coisa com o Padding!!!*/
+        </style>
+    </head>
+    <body>
+        <h1 class="Margin_Padrao">Usando o Margin Padrão</h1>
+        <h1 class="Margin_VericalLateral">Usando o Margin que cuida da Vertical e Lateral</h1>
+        <h1 class="Margin_Direcoes_Individuais">Margin Cuida de todas as Direções de forma individual.</h1>
+    </body>
+</html>
